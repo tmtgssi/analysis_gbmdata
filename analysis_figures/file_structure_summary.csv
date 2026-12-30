@@ -1,0 +1,11 @@
+,CTIME,CSPEC,POSHIST
+File,glg_ctime_b0_190301_v00.pha,glg_cspec_b0_101101_v00.pha,glg_poshist_all_190301_v01.fit
+Size (MB),11.51,5.41,9.19
+Number of HDUs,4,4,2
+Rows in main table,"302,052","19,369","86,520"
+Columns in main table,5,5,19
+Energy channels,8,128,-
+Median time step (s),0.256,4.096,1.0
+Span (hours),24.0,24.0,24.03
+Gaps longer than 60 s,9,8,0
+Column names,"COUNTS, EXPOSURE, QUALITY, TIME, ENDTIME","COUNTS, EXPOSURE, QUALITY, TIME, ENDTIME","SCLK_UTC, QSJ_1, QSJ_2, QSJ_3, QSJ_4, WSJ_1, WSJ_2, WSJ_3, POS_X, POS_Y, POS_Z, VEL_X, VEL_Y, VEL_Z, SC_LAT, SC_LON, SADA_PY, SADA_NY, FLAGS"
